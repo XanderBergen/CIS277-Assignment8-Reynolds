@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/CIS277-Assignment8-Reynolds.vcxproj
+/CIS277-Assignment8-Reynolds.vcxproj.filters
