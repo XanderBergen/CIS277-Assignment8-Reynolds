@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CIS277-Assignment8-Reynolds.vcxproj" />
+  <Project Path="CIS277-Assignment8-Reynolds.vcxproj" Id="a2ed77b4-7191-44ae-a190-c03ee007e82f" />
 </Solution>
