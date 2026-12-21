@@ -49,3 +49,21 @@ python validate.py
 ### Student Test Predictions
 
 I created a test with seven rooms with varying request counts, duplicate location names, and differences in capitalization. The expected dispatch order by room ID is 70, 24, 2, 10, 31, 8, 5. I expect rooms to be dispatched by descending request count, then case-sensitive location order, and finally ascending room ID. I also expect the remaining vector to maintain a valid max-heap after each dispatch, and return std::nullopt after all rooms have been removed.
+
+### Student Test Results
+
+Each record is represented as an (ID, Location, Open Requests) tuple.
+
+| Test | Expected Output | Actual Output | Result |
+|---|---|---|---|
+| Tied requests and dispatch priority | (70, Tutoring, 9), (24, Computer Lab, 5), (2, Library, 5), (10, Library, 5), (31, Library, 5), (8, library, 5), (5, Advising, 1) | | |
+| Heap valid after build and each dispatch | YES | | |
+| Empty heap returns nullopt | YES | | |
+
+### Program Execution Results
+
+| Program | Expected Result | Actual Result | Exit Code |
+|---|---|---|---|
+| Dispatch Demo | (10, Library, 9), (11, Cafeteria, 7), (52, Media Center, 6) | | |
+| Student Tests | 1/1 tests passed | | |
+| Public Validator | 9/9 checks passed | | |
